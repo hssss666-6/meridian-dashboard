@@ -45,7 +45,7 @@ npm run verify   # Run check + test + build
 ## Deployment
 
 ### GitHub Pages
-Push to `main` — `.github/workflows/deploy.yml` runs `check`, `test`, `build`, and publishes `dist/` automatically.
+Configured to serve static files directly from the `main` branch root (`/`) with `.nojekyll` enabled (zero build step required).
 
 ### Vercel
 Import the repository into Vercel. `vercel.json` is preconfigured with `buildCommand: "npm run verify"`, `outputDirectory: "dist"`, and strict security headers. See `.env.example` for optional public configuration documentation.
